@@ -1,4 +1,4 @@
 {
-  "payload": "{\"kind\":\"mesaonce.hub_directory.v1\",\"version\":1,\"issued_at\":\"2026-10-20T21:38:05.899Z\",\"urls\":[\"https://mesaonce-api.147-93-4-12.sslip.io\"]}",
-  "sig": "YF/gdclomFjEraJRaHTTThuRG1QjiMuti0wLSRwtglKt3/4oyEdI2Tu+XP7oLTbrsQwV2IZKJqBtXxocQSMwAQ=="
+  "payload": "{\"kind\":\"mesaonce.hub_directory.v1\",\"version\":2,\"issued_at\":\"2026-12-31T17:20:09.829Z\",\"urls\":[\"https://api.mesaonce.com\",\"https://mesaonce-api.147-93-4-12.sslip.io\"]}",
+  "sig": "KB0D8y4wYyP689FahqOe1PQXRyTmYNdB5FUBPB6P36GWPcwBWNdmLPDt1IRJc7cn1lzcO07LjvV8xbczcI8+DQ=="
 }
